@@ -70,4 +70,4 @@ Durations are formatted in a scheme called `m50`, which is a byte value represen
 
 **TODO**
 
-Wiki Source: Project "[Porygon](https://github.com/numinit/porygon)")
+Wiki Source: Project "[Porygon](https://github.com/numinit/porygon)"
